@@ -1,0 +1,5 @@
+*.gz
+gene_expr_*.csv
+gpl*_annotation.csv
+data/
+__pycache__/
